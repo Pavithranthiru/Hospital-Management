@@ -1,0 +1,120 @@
+.dashboard-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+  padding: 20px;
+  background: #f4f6f8;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.dashboard-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-sidebar li {
+  margin: 15px 0;
+}
+
+.dashboard-sidebar a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.dashboard-sidebar a:hover {
+  color: #1976d2;
+}
+
+/* Main Content */
+.dashboard-main {
+  padding: 20px;
+  overflow-y: auto;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Stat cards */
+.stat-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: default;
+}
+
+.stat-card span {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Color variations */
+.patient-card { background: #e3f2fd; color: #0d47a1; }
+.doctor-card { background: #f1f8e9; color: #33691e; }
+.appointment-card { background: #fff3e0; color: #e65100; }
+.medicine-card { background: #fce4ec; color: #880e4f; }
+
+/* Appointments table */
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.appointments-table th, .appointments-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.appointments-table th {
+  background: #1976d2;
+  color: #fff;
+}
+
+.appointments-table tbody tr:hover {
+  background: #f1f1f1;
+}
+.dashboard-main {
+  padding: 20px;
+  overflow-y: auto;   /* enable vertical scroll */
+  height: 100vh;      /* fill viewport */
+  scroll-behavior: smooth;
+}

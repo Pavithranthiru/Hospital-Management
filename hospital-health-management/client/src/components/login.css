@@ -1,0 +1,91 @@
+/* Ensure body takes full screen and disables scroll */
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevents scrolling */
+}
+
+/* Full background for Login Page */
+.login-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Background image */
+  background: url("./pngtree-2-5d-see-a-doctor-medical-hospital-picture-image_930646.jpg")
+    no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Overlay for the login card */
+.login-container {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: relative;
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #1a4a73;
+  margin-bottom: 20px;
+}
+
+.login-container p {
+  font-size: 14px;
+  color: #444;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-container label {
+  font-weight: 600;
+  color: #333;
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #1a73e8;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1a73e8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background: #155ab6;
+}
+
+.login-container .error {
+  color: red;
+  margin-bottom: 10px;
+  text-align: center;
+}
